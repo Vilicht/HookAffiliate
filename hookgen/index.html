@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+<title>HookGen — TikTok Affiliate Script Generator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+<div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+
+<!-- BANNER IKLAN ATAS -->
+<div class="ad-banner ad-top">
+  <div class="ad-banner-inner">
+    <!-- Tempel kode iklan Anda di sini (Google AdSense, dll) -->
+    <!-- Contoh: <ins class="adsbygoogle" ...></ins> -->
+    <ins class="adsbygoogle"
+         style="display:block;width:100%;min-height:90px;"
+         data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+         data-ad-slot="XXXXXXXXXX"
+         data-ad-format="horizontal"
+         data-full-width-responsive="true"></ins>
+  </div>
+  <span class="ad-label">Iklan</span>
+</div>
+
+<nav>
+  <div class="nav-logo">
+    <div class="nav-mark"><svg viewBox="0 0 12 12" fill="none"><path d="M6 1L10 6L6 11L2 6Z" fill="#fff"/></svg></div>
+    Hook<span class="lc">Gen</span>
+  </div>
+  <div class="nav-r">
+    <div class="nav-tag">TikTok Affiliate</div>
+    <div class="nav-by">by VL</div>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-ey"><span class="ey-pill">Script Generator v3</span></div>
+  <h1><span class="l1">Hook Affiliate</span><span class="l2">yang Konversi.</span></h1>
+  <p class="hero-sub">Generator skrip TikTok affiliate multi-niche bertenaga AI + library lokal 300+ template. Pilih niche, atur produk, generate — langsung salin dan posting.</p>
+  <div class="hero-stats">
+    <div class="hs"><div class="hs-val">12</div><div class="hs-lbl">Niche</div></div>
+    <div class="hs"><div class="hs-val">8</div><div class="hs-lbl">Angle</div></div>
+    <div class="hs"><div class="hs-val">300+</div><div class="hs-lbl">Template</div></div>
+    <div class="hs"><div class="hs-val">AI</div><div class="hs-lbl">Powered</div></div>
+  </div>
+</div>
+
+<div class="main">
+
+  <!-- 01 Niche -->
+  <div class="fb">
+    <div class="bh"><div class="bn">01</div><div class="bt">Pilih Niche</div><div class="bl"></div></div>
+    <div class="niche-scroll" id="nicheGrid"></div>
+  </div>
+
+  <!-- 02 Produk & Harga -->
+  <div class="fb">
+    <div class="bh"><div class="bn">02</div><div class="bt">Produk &amp; Harga</div><div class="bl"></div></div>
+    <div class="row2" style="margin-bottom:12px">
+      <div class="field">
+        <label>Kategori Produk</label>
+        <select id="cat"></select>
+      </div>
+      <div class="field">
+        <div class="field-meta"><label>Nama / Info Spesifik Produk</label><span class="char-ct" id="extraCt">0/80</span></div>
+        <input type="text" id="extra" maxlength="80" placeholder="Nama produk, keunggulan utama, brand…"/>
+      </div>
+    </div>
+    <div class="field" style="margin-bottom:12px">
+      <label>USP / Keunggulan (opsional, untuk AI lebih relevan)</label>
+      <textarea id="usp" placeholder="Contoh: sudah BPOM, teknologi nano-fiber, hasil dalam 7 hari, best seller 50rb+, dll…" rows="2"></textarea>
+    </div>
+    <div class="field">
+      <label>Range Harga</label>
+      <div class="price-row" id="priceRow">
+        <button class="pp active" data-val="&lt;50rb">‹50rb</button>
+        <button class="pp" data-val="50rb-100rb">50–100rb</button>
+        <button class="pp" data-val="100rb-300rb">100–300rb</button>
+        <button class="pp" data-val="300rb-1jt">300rb–1jt</button>
+        <button class="pp" data-val="1jt-3jt">1–3jt</button>
+        <button class="pp" data-val="&gt;3jt">›3jt</button>
+        <div class="pcw"><input class="pci" id="priceCustom" type="text" placeholder="Atau ketik harga…"/></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 03 Angle Hook -->
+  <div class="fb">
+    <div class="bh"><div class="bn">03</div><div class="bt">Angle Hook</div><div class="bl"></div></div>
+    <p class="bsub">Pilih pendekatan psikologis yang paling cocok untuk produk dan target audiens kamu.</p>
+    <div class="pills" id="pills">
+      <button class="pill active" data-val="shock">⚡ Shock Value</button>
+      <button class="pill" data-val="regret">😤 Fear of Missing Out</button>
+      <button class="pill" data-val="relate">😭 Relatable Pain</button>
+      <button class="pill" data-val="secret">🤫 Rahasia Eksklusif</button>
+      <button class="pill" data-val="challenge">🔥 Proof &amp; Challenge</button>
+      <button class="pill" data-val="compare">⚖️ Perbandingan</button>
+      <button class="pill" data-val="story">💬 Storytelling</button>
+      <button class="pill" data-val="edu">🎓 Edukasi &amp; Insight</button>
+      <button class="pill" data-val="transformation">✨ Transformasi</button>
+      <button class="pill" data-val="unboxing">📦 Unboxing Reaction</button>
+    </div>
+  </div>
+
+  <!-- 04 Tone & Setting -->
+  <div class="fb">
+    <div class="bh"><div class="bn">04</div><div class="bt">Tone &amp; Setting</div><div class="bl"></div></div>
+    <div class="row2" style="margin-bottom:10px">
+      <div class="field"><label>Gaya Bahasa</label>
+        <select id="tone">
+          <option value="gaul">Gaul anak muda</option>
+          <option value="formal">Semi formal profesional</option>
+          <option value="casual">Casual santai</option>
+          <option value="ibu">Tone ibu-ibu hangat</option>
+          <option value="gen-z">Gen Z (no cap, lowkey)</option>
+          <option value="humble">Humble &amp; genuine</option>
+          <option value="expert">Expert / authority tone</option>
+        </select>
+      </div>
+      <div class="field"><label>Jumlah Skrip</label>
+        <select id="count">
+          <option value="2">2 skrip</option>
+          <option value="3">3 skrip</option>
+          <option value="4">4 skrip</option>
+          <option value="5">5 skrip</option>
+        </select>
+      </div>
+    </div>
+    <div class="row2" style="margin-bottom:10px">
+      <div class="field"><label>Target Audiens</label>
+        <select id="audience">
+          <option value="umum">Umum semua kalangan</option>
+          <option value="remaja">Remaja 15–20 tahun</option>
+          <option value="dewasa-muda">Dewasa muda 20–30</option>
+          <option value="ibu-rumah-tangga">Ibu rumah tangga</option>
+          <option value="profesional">Profesional / karyawan</option>
+          <option value="mahasiswa">Mahasiswa budget-conscious</option>
+          <option value="senior">30–45 tahun mapan</option>
+        </select>
+      </div>
+      <div class="field"><label>Platform</label>
+        <select id="platform">
+          <option value="tiktok">TikTok</option>
+          <option value="reels">Instagram Reels</option>
+          <option value="youtube-shorts">YouTube Shorts</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="adv-toggle" id="advToggle" onclick="toggleAdv()">
+      <span class="adv-arrow" id="advArrow">▶</span>
+      <span>Opsi Lanjutan (Panjang skrip, CTA kustom, mood)</span>
+    </div>
+    <div class="adv-body" id="advBody">
+      <div style="height:12px"></div>
+      <div class="row3" style="margin-bottom:10px">
+        <div class="field"><label>Panjang Hook</label>
+          <select id="hookLen">
+            <option value="short">Singkat (1 kalimat)</option>
+            <option value="medium" selected>Sedang (2 kalimat)</option>
+            <option value="long">Panjang (3 kalimat)</option>
+          </select>
+        </div>
+        <div class="field"><label>Panjang Body</label>
+          <select id="bodyLen">
+            <option value="short">Singkat (3–4 kalimat)</option>
+            <option value="medium" selected>Sedang (5–7 kalimat)</option>
+            <option value="long">Panjang (8–10 kalimat)</option>
+            <option value="ultra">Ultra panjang (10–15 kalimat)</option>
+          </select>
+        </div>
+        <div class="field"><label>Emosi Dominan</label>
+          <select id="emotion">
+            <option value="excited">Excited / antusias</option>
+            <option value="calm">Calm / trustworthy</option>
+            <option value="urgency">Urgensi / FOMO</option>
+            <option value="curious">Penasaran / cliffhanger</option>
+            <option value="empathy">Empati / relatable</option>
+          </select>
+        </div>
+      </div>
+      <div class="field" style="margin-bottom:10px">
+        <label>CTA Kustom (kosongkan = auto keranjang kuning)</label>
+        <input type="text" id="ctaCustom" placeholder="Contoh: klik keranjang kuning, DM aku 'INFO', tap keranjang sekarang…"/>
+      </div>
+      <div class="field">
+        <label>Kata Kunci Wajib Masuk Skrip (pisahkan koma)</label>
+        <input type="text" id="keywords" placeholder="Contoh: gratis ongkir, limited stock, garansi 30 hari…"/>
+      </div>
+    </div>
+  </div>
+
+  <!-- 05 Mode Generate -->
+  <div class="fb">
+    <div class="bh"><div class="bn">05</div><div class="bt">Mode Generate</div><div class="bl"></div></div>
+    <div class="tip">
+      <strong>AI Mode</strong> — menghasilkan skrip unik lewat Groq API (llama-3.3-70b). Lebih variatif dan kontekstual.<br>
+      <strong>Lokal Mode</strong> — 300+ template tersimpan, instan tanpa internet. Fallback otomatis jika AI limit.
+    </div>
+    <div class="mode-toggle">
+      <button class="mt-btn active" id="modeAI" onclick="setMode('ai')">
+        <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M8 1L9.8 6.2L15 8L9.8 9.8L8 15L6.2 9.8L1 8L6.2 6.2L8 1Z" fill="currentColor"/></svg>
+        AI Generate
+      </button>
+      <button class="mt-btn local" id="modeLocal" onclick="setMode('local')">
+        <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><rect x="2" y="2" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.4" fill="none"/><path d="M5 8h6M8 5v6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        Lokal Instan
+      </button>
+    </div>
+    <div class="gbw">
+      <button class="gb" id="genBtn" onclick="generate()">
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M8 1L9.8 6.2L15 8L9.8 9.8L8 15L6.2 9.8L1 8L6.2 6.2L8 1Z" fill="currentColor"/></svg>
+        Generate Skrip
+      </button>
+    </div>
+  </div>
+
+  <div id="errArea"></div>
+  <div class="results" id="results"></div>
+
+  <!-- BANNER IKLAN INLINE (muncul setelah generate) -->
+  <div class="ad-banner ad-inline" id="adAfterGenerate" style="display:none;">
+    <div class="ad-banner-inner">
+      <!-- Tempel kode iklan Anda di sini -->
+      <ins class="adsbygoogle"
+           style="display:block;width:100%;min-height:120px;"
+           data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+           data-ad-slot="YYYYYYYYYY"
+           data-ad-format="rectangle"
+           data-full-width-responsive="true"></ins>
+    </div>
+    <span class="ad-label">Iklan</span>
+  </div>
+
+</div>
+
+<footer>
+  Made with 🔥 by <span>VL</span> &nbsp;·&nbsp; TikTok Affiliate Tools &nbsp;·&nbsp; HookGen v3
+</footer>
+
+<!-- Google AdSense script (ganti dengan publisher ID kamu) -->
+<!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+
+<script src="js/app.js"></script>
+</body>
+</html>
